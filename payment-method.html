@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Choose Payment Method</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <img src="https://trustwallet.com/assets/images/media/assets/TWT.png" alt="Trust Wallet Logo" class="logo">
+    <h1 class="glow-text">Choose Payment Method</h1>
+  </header>
+  <main>
+    <section class="wallet">
+      <h2>Bitcoin</h2>
+      <img src="qr-btc.png" alt="BTC QR Code" class="qr">
+      <p id="btc-address">bc1q036k7urq5pvjq29pep96ds4gftgmwycymnzs48</p>
+      <button class="copy-btn" onclick="copyText('btc-address')">Copy Address</button>
+      <p class="hint">💡 Tap the glowing button to copy this address</p>
+    </section>
+
+    <section class="wallet">
+      <h2>USDT (TRC20)</h2>
+      <img src="qr-usdt.png" alt="USDT QR Code" class="qr">
+      <p id="usdt-address">TWuspo2EFsdb551sVaXJjM7yZ3fGiP2UZ5</p>
+      <button class="copy-btn" onclick="copyText('usdt-address')">Copy Address</button>
+      <p class="hint">💡 Tap the glowing button to copy this address</p>
+    </section>
+
+    <section class="wallet">
+      <h2>Ethereum</h2>
+      <img src="qr-eth.png" alt="ETH QR Code" class="qr">
+      <p id="eth-address">0xb8DDf6611c7A8a5D726B68F2A5F110BD2B839dAd</p>
+      <button class="copy-btn" onclick="copyText('eth-address')">Copy Address</button>
+      <p class="hint">💡 Tap the glowing button to copy this address</p>
+    </section>
+
+    <a class="btn" href="confirmation.html">I've Sent Payment</a>
+  </main>
+  <footer>© 2025 Trust Wallet Inc. — All payments go directly to Trust Wallet.</footer>
+  <script>
+    function copyText(id) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text);
+      alert("Copied: " + text);
+    }
+  </script>
+</body>
+</html>

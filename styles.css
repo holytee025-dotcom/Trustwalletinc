@@ -1,0 +1,14 @@
+body { background:#0f172a; color:white; font-family:Arial, sans-serif; text-align:center; margin:0; padding:0;}
+.site-header { display:flex; flex-direction:column; align-items:center; background:#0b1220; padding:10px;}
+.logo { width:50px; height:50px; margin-bottom:5px;}
+.glow-text { text-shadow: 0 0 10px #7c3aed, 0 0 20px #06b6d4; animation: glow 2s ease-in-out infinite alternate; }
+@keyframes glow { from { text-shadow:0 0 10px #7c3aed;} to { text-shadow:0 0 20px #06b6d4;} }
+.btn { background:linear-gradient(90deg,#7c3aed,#06b6d4); color:white; padding:10px 20px; text-decoration:none; border-radius:8px; display:inline-block; margin-top:20px; }
+.amount-input { padding:10px; border-radius:6px; border:none; width:200px; text-align:center; }
+.wallet { background:rgba(255,255,255,0.05); margin:20px auto; padding:15px; max-width:400px; border-radius:10px; }
+.qr { max-width:150px; display:block; margin:10px auto; }
+.copy-btn { background:#1e293b; color:white; border:none; padding:8px 15px; border-radius:6px; cursor:pointer; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 5px #06b6d4; } 50% { box-shadow: 0 0 20px #06b6d4; } 100% { box-shadow: 0 0 5px #06b6d4; } }
+.hint { font-size:0.85rem; color:#94a3b8; margin-top:5px;}
+footer { margin-top:30px; padding:10px; font-size:0.85rem; color:#94a3b8;}
+a { color:#38bdf8; }
